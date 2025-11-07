@@ -33,10 +33,10 @@ services:
     links:
       - db:database
     environment:
-        ETHEREUM_JSONRPC_HTTP_URL: https://rpc-inception.bqtech.in
-        ETHEREUM_JSONRPC_TRACE_URL: https://rpc-inception.bqtech.in
-        ETHEREUM_JSONRPC_WS_URL: wss://rpc-inception.bqtech.in/ws
-        CHAIN_ID: 20250819
+       ETHEREUM_JSONRPC_HTTP_URL: https://rpc.inceptionchain.io
+       ETHEREUM_JSONRPC_TRACE_URL: https://rpc.inceptionchain.io
+       ETHEREUM_JSONRPC_WS_URL: wss://rpc-inception.bqtech.in/ws
+       CHAIN_ID: 1805
 
   # nft_media_handler:
   #   depends_on:
